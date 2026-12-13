@@ -12,3 +12,11 @@ Demanda e pré-contratos → projeto básico → energia e conectividade → CAP
 
 ## Controles
 Separar custo de energia, infraestrutura, equipamentos, refrigeração, conectividade, pessoal, manutenção, depreciação, financiamento e utilização comercial. PUE, disponibilidade e capacidade só serão divulgados como resultados quando medidos e documentados.
+
+## Gestão da unidade — MEX Workforce
+
+- [Landing page de gestão](./docs/management/index.html)
+- [Charter, autonomia e limites](./docs/management/TEAM-CHARTER.md)
+- [Metas e scorecard](./docs/management/UNIT-GOALS.md)
+
+As personas são agentes digitais fictícios. Metas são propostas; indicadores sem evidência permanecem UNVERIFIED. Aprovações de alto impacto permanecem humanas.
